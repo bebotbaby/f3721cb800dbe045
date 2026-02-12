@@ -1,0 +1,8 @@
+Video URL:
+https://bebotbaby.github.io/player/?list=https://raw.githubusercontent.com/bebotbaby/f3721cb800dbe045/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://bebotbaby.github.io/player/?list=https://raw.githubusercontent.com/bebotbaby/f3721cb800dbe045/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/6e9975ff8f70a5e65d91cb6544c891f7.ass

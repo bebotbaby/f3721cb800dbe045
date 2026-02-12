@@ -1,0 +1,364 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1432
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.44,0:00:09.84,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:14.25,0:00:15.25,Default,,0,0,0,,GO!
+Dialogue: 0,0:00:15.25,0:00:17.78,Default,,0,0,0,,♪ HERE COMES THE POWER RANGERS ♪
+Dialogue: 0,0:00:17.78,0:00:19.01,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:19.02,0:00:20.32,Default,,0,0,0,,GO!
+Dialogue: 0,0:00:20.32,0:00:23.89,Default,,0,0,0,,♪ TRAINING HARD\N   TO BE THE BEST THAT WE CAN ♪
+Dialogue: 0,0:00:23.89,0:00:25.26,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:25.26,0:00:30.16,Default,,0,0,0,,♪ PROTECTING PEOPLE\N   FROM THE EVIL DAI SHI CLAN ♪
+Dialogue: 0,0:00:30.16,0:00:31.49,Default,,0,0,0,,♪ STAND UP\N   FOR WHAT WE KNOW IS RIGHT ♪
+Dialogue: 0,0:00:31.50,0:00:32.63,Default,,0,0,0,,♪ WE WILL NEVER LOSE A FIGHT ♪
+Dialogue: 0,0:00:32.63,0:00:34.30,Default,,0,0,0,,♪ DAI SHI ♪\N                     ♪ GO AWAY ♪
+Dialogue: 0,0:00:34.30,0:00:35.60,Default,,0,0,0,,♪ WE'RE HERE ♪\N             ♪ TO SAVE THE DAY ♪
+Dialogue: 0,0:00:35.60,0:00:37.93,Default,,0,0,0,,♪ 'CAUSE WE'RE\N       THE POWER RANGERS ♪
+Dialogue: 0,0:00:37.94,0:00:39.04,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:39.04,0:00:40.97,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:40.97,0:00:44.17,Default,,0,0,0,,♪ WE'RE FAST, WE'RE STRONG,\N          UNSTOPPABLE ♪
+Dialogue: 0,0:00:44.18,0:00:45.95,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:45.95,0:00:48.22,Default,,0,0,0,,♪ HERE COMES THE POWER RANGERS ♪
+Dialogue: 0,0:00:48.22,0:00:49.62,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:49.62,0:00:50.85,Default,,0,0,0,,♪ JUNGLE, HERE WE GO! ♪
+Dialogue: 0,0:00:50.85,0:00:52.15,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:52.15,0:00:53.38,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:53.39,0:00:55.02,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:55.02,0:00:56.25,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:00:56.26,0:00:57.53,Default,,0,0,0,,GO! GO!
+Dialogue: 0,0:00:57.53,0:00:59.66,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:59.66,0:01:02.19,Default,,0,0,0,,♪ JUNGLE FURY ♪
+Dialogue: 0,0:01:02.20,0:01:04.50,Default,,0,0,0,,RJ: OW! ALL RIGHT.
+Dialogue: 0,0:01:04.50,0:01:10.37,Default,,0,0,0,,HEY, GUYS.\N    HOW ABOUT A LITTLE POWWOW?
+Dialogue: 0,0:01:10.37,0:01:13.94,Default,,0,0,0,,THIS ARCHAEOLOGIST HAS FOUND\N        FIVE CRYSTAL EYES.
+Dialogue: 0,0:01:13.94,0:01:16.21,Default,,0,0,0,,FIVE WHAT?\N          CRYSTAL EYES.
+Dialogue: 0,0:01:16.21,0:01:18.78,Default,,0,0,0,,DURING THE BEAST WARS\N        10,000 YEARS AGO,
+Dialogue: 0,0:01:18.78,0:01:21.61,Default,,0,0,0,,THE PHANTOMS WERE THE BADDEST\N          BEASTS AROUND,
+Dialogue: 0,0:01:21.62,0:01:22.75,Default,,0,0,0,,BUT ONE BY ONE,
+Dialogue: 0,0:01:22.75,0:01:24.58,Default,,0,0,0,,THE MASTERS DESTROYED\N        ALL EIGHT OF THEM,
+Dialogue: 0,0:01:24.58,0:01:26.38,Default,,0,0,0,,SAVING THE HUMAN RACE.
+Dialogue: 0,0:01:26.39,0:01:27.99,Default,,0,0,0,,WHEN EACH BEAST WAS DESTROYED,
+Dialogue: 0,0:01:27.99,0:01:33.09,Default,,0,0,0,,A CRYSTAL EYE WAS LEFT\N  IN THE ASHES ABOUT{\i1} THIS{\i0} SIZE.
+Dialogue: 0,0:01:33.09,0:01:36.39,Default,,0,0,0,,TONIGHT, THE STARS\N  ARE IN A VERY RARE ALIGNMENT.
+Dialogue: 0,0:01:36.40,0:01:38.40,Default,,0,0,0,,IF THE STARLIGHT SHINES\N        THROUGH THE EYE --
+Dialogue: 0,0:01:38.40,0:01:40.43,Default,,0,0,0,,BINGO, BANGO, BONGO --
+Dialogue: 0,0:01:40.43,0:01:43.36,Default,,0,0,0,,THE PHANTOM BEASTS\N    ARE BROUGHT BACK TO LIFE.
+Dialogue: 0,0:01:43.37,0:01:45.97,Default,,0,0,0,,IF DAI SHI GETS HIS HANDS\NON THOSE CRYSTAL EYES...
+Dialogue: 0,0:01:45.97,0:01:48.84,Default,,0,0,0,,WE'VE GOT A WHOLE ARMY OF\N  PHANTOM BEASTS TO WORRY ABOUT.
+Dialogue: 0,0:01:48.84,0:01:51.94,Default,,0,0,0,,PRECISELY.\N  THERE ARE EIGHT CRYSTAL EYES.
+Dialogue: 0,0:01:51.95,0:01:54.18,Default,,0,0,0,,SHE ONLY HAS FIVE.
+Dialogue: 0,0:01:54.18,0:01:57.42,Default,,0,0,0,,THAT MEANS DAI SHI\N     MAY ALREADY HAVE THREE.
+Dialogue: 0,0:01:57.42,0:01:59.95,Default,,0,0,0,,DR. SILVIA JENNINGS --
+Dialogue: 0,0:01:59.95,0:02:01.95,Default,,0,0,0,,SHE'S PROBABLY GOT NO IDEA\N                WHAT THEY ARE.
+Dialogue: 0,0:02:01.96,0:02:04.46,Default,,0,0,0,,WE HAVE TO MAKE SURE THOSE\NCRYSTAL EYES ARE SAFE TONIGHT.
+Dialogue: 0,0:02:05.99,0:02:07.52,Default,,0,0,0,,Jellica: AAH!
+Dialogue: 0,0:02:07.53,0:02:11.07,Default,,0,0,0,,ONLY THREE CRYSTAL EYES?\N    KEEP LOOKING!
+Dialogue: 0,0:02:11.07,0:02:12.74,Default,,0,0,0,,BUT WE HAVE LOOKED\N                 EVERYWHERE!
+Dialogue: 0,0:02:12.73,0:02:14.60,Default,,0,0,0,,SOMEONE ELSE\N           MUST HAVE FOUND THEM.
+Dialogue: 0,0:02:14.60,0:02:16.83,Default,,0,0,0,,THERE'S NO MORE TIME.\N           TONIGHT, THE STARS --
+Dialogue: 0,0:02:16.84,0:02:18.51,Default,,0,0,0,,I KNOW WHAT TONIGHT IS!
+Dialogue: 0,0:02:18.51,0:02:19.91,Default,,0,0,0,,OH!
+Dialogue: 0,0:02:19.91,0:02:23.75,Default,,0,0,0,,GO AHEAD.\N         DESTROY JELLICA.
+Dialogue: 0,0:02:23.74,0:02:25.98,Default,,0,0,0,,THAT'S ALWAYS BEEN\N     YOUR PROBLEM, GRIZZAKA.
+Dialogue: 0,0:02:25.98,0:02:28.58,Default,,0,0,0,,YOU DESTROY\N      WHAT YOU CANNOT HAVE.
+Dialogue: 0,0:02:28.58,0:02:32.18,Default,,0,0,0,,I'M HERE TO TAKE BACK MY THRONE\N  BEFORE YOU DESTROY THAT, TOO.
+Dialogue: 0,0:02:32.19,0:02:34.16,Default,,0,0,0,,YOU DARE TO LECTURE ME?
+Dialogue: 0,0:02:34.15,0:02:38.02,Default,,0,0,0,,YOUR INCOMPETENCE COST US\N THE GREAT BEAST WAR!
+Dialogue: 0,0:02:38.03,0:02:40.86,Default,,0,0,0,,[ GRUNTS ]
+Dialogue: 0,0:02:40.86,0:02:44.26,Default,,0,0,0,,AAH!
+Dialogue: 0,0:02:44.26,0:02:45.89,Default,,0,0,0,,WHAT?\N                       AH.
+Dialogue: 0,0:02:45.90,0:02:47.50,Default,,0,0,0,,HMM.
+Dialogue: 0,0:02:47.50,0:02:53.00,Default,,0,0,0,,DO YOU RECOGNIZE THAT POWER?\N        YES. IT'S ZOCATO.
+Dialogue: 0,0:02:53.01,0:02:56.68,Default,,0,0,0,,[ GRUNTS ]\NYOU'RE WASTING MY ENERGY.
+Dialogue: 0,0:02:56.68,0:02:59.35,Default,,0,0,0,,I HAVE POWER RANGERS\N     TO DESTROY.
+Dialogue: 0,0:02:59.35,0:03:00.88,Default,,0,0,0,,GOOD LUCK.
+Dialogue: 0,0:03:05.42,0:03:06.85,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:03:06.85,0:03:10.52,Default,,0,0,0,,WITH CARNISOAR DESTROYED,\NI MUST GATHER FEAR IN THE CITY,
+Dialogue: 0,0:03:10.52,0:03:15.72,Default,,0,0,0,,THEN RETURN AND PUT DAI SHI AWAY\NBEFORE HE GROWS TOO STRONG.
+Dialogue: 0,0:03:15.73,0:03:17.06,Default,,0,0,0,,YES, GRIZZAKA.
+Dialogue: 0,0:03:17.06,0:03:19.79,Default,,0,0,0,,KEEP AN EYE ON HIM.\N      [ GROWLS ]
+Dialogue: 0,0:03:19.80,0:03:22.00,Default,,0,0,0,,OF COURSE.
+Dialogue: 0,0:03:28.58,0:03:32.35,Default,,0,0,0,,[ SIGHS ]\N  HOME, SWEET HOME.
+Dialogue: 0,0:03:32.35,0:03:35.02,Default,,0,0,0,,MAYBE WE SHOULD REDECORATE\N            NOW THAT WE'RE BACK.
+Dialogue: 0,0:03:35.02,0:03:36.82,Default,,0,0,0,,DON'T GET TOO COMFORTABLE.
+Dialogue: 0,0:03:36.82,0:03:39.42,Default,,0,0,0,,GRIZZAKA IS GATHERING\N    MORE STRENGTH.
+Dialogue: 0,0:03:39.42,0:03:43.26,Default,,0,0,0,,I NEED TO GET THE UPPER HAND\N  BEFORE HE RETURNS,
+Dialogue: 0,0:03:43.26,0:03:45.53,Default,,0,0,0,,OR HE WILL DESTROY US BOTH.
+Dialogue: 0,0:03:45.53,0:03:48.80,Default,,0,0,0,,MAYBE I HAVE AN IDEA.
+Dialogue: 0,0:03:52.97,0:03:56.47,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:04:02.54,0:04:06.14,Default,,0,0,0,,THE CRYSTAL EYES.
+Dialogue: 0,0:04:06.15,0:04:07.62,Default,,0,0,0,,EXCELLENT.
+Dialogue: 0,0:04:07.61,0:04:11.05,Default,,0,0,0,,BUT WAIT, I WAS DOING\NTHE CROSSWORD PUZZLE,
+Dialogue: 0,0:04:11.05,0:04:14.09,Default,,0,0,0,,AND 5-DOWN\NWAS "A DIGGER OF RELICS."
+Dialogue: 0,0:04:14.09,0:04:18.69,Default,,0,0,0,,I TURN THE PAPER OVER, AND THERE\NIT WAS -- "ARCHAEOLOGIST."
+Dialogue: 0,0:04:20.09,0:04:22.12,Default,,0,0,0,,SHE HAS THE OTHER FIVE.
+Dialogue: 0,0:04:25.70,0:04:28.33,Default,,0,0,0,,THE RETINAL SCAN WAS NEGATIVE\N    FOR CROCODILE.
+Dialogue: 0,0:04:28.34,0:04:29.41,Default,,0,0,0,,Casey: IGUANA.
+Dialogue: 0,0:04:29.40,0:04:32.43,Default,,0,0,0,,PARDON ME?
+Dialogue: 0,0:04:32.44,0:04:34.97,Default,,0,0,0,,I READ THAT YOU HADN'T\N     IDENTIFIED ONE OF THE EYES.
+Dialogue: 0,0:04:34.98,0:04:37.11,Default,,0,0,0,,THAT ONE\N             IS AN IGUANA'S EYE.
+Dialogue: 0,0:04:37.11,0:04:41.58,Default,,0,0,0,,I'VE BEEN TRYING TO DETERMINE\NTHAT FOR A LONG TIME.
+Dialogue: 0,0:04:41.58,0:04:44.18,Default,,0,0,0,,I'M SILVIA JENNINGS.
+Dialogue: 0,0:04:44.18,0:04:46.01,Default,,0,0,0,,HOW DID YOU KNOW?
+Dialogue: 0,0:04:48.56,0:04:52.13,Default,,0,0,0,,I WENT TO A SCHOOL THAT\N  SPECIALIZED IN ANIMAL SPIRITS.
+Dialogue: 0,0:04:52.13,0:04:53.70,Default,,0,0,0,,MY TEACHER\N              USED TO ALWAYS SAY
+Dialogue: 0,0:04:53.69,0:04:55.76,Default,,0,0,0,,THAT EVERYONE HAS\N        AN ANIMAL SPIRIT INSIDE.
+Dialogue: 0,0:04:55.76,0:04:56.76,Default,,0,0,0,,REALLY?
+Dialogue: 0,0:04:56.76,0:04:58.63,Default,,0,0,0,,MY FATHER USED TO SAY,
+Dialogue: 0,0:04:58.63,0:05:00.50,Default,,0,0,0,,"LIVE IN HARMONY\NWITH YOUR ANIMAL SPIRIT,
+Dialogue: 0,0:05:00.50,0:05:02.43,Default,,0,0,0,,AND YOU'LL BE IN HARMONY\N   WITH YOURSELF."
+Dialogue: 0,0:05:02.44,0:05:06.41,Default,,0,0,0,,GENTLE, PLAYFUL,\N                LIKES WATER --
+Dialogue: 0,0:05:06.41,0:05:08.61,Default,,0,0,0,,YOUR SPIRIT IS A DOLPHIN.
+Dialogue: 0,0:05:08.61,0:05:10.14,Default,,0,0,0,,RIGHT AGAIN.
+Dialogue: 0,0:05:10.14,0:05:12.34,Default,,0,0,0,,LISTEN.
+Dialogue: 0,0:05:12.35,0:05:14.18,Default,,0,0,0,,I KNOW THIS SOUNDS CRAZY,
+Dialogue: 0,0:05:14.18,0:05:15.98,Default,,0,0,0,,BUT THERE ARE CERTAIN PEOPLE\N              WHO'D DO ANYTHING
+Dialogue: 0,0:05:15.98,0:05:17.61,Default,,0,0,0,,TO GET THEIR HANDS\N           ON YOUR CRYSTAL EYES.
+Dialogue: 0,0:05:17.62,0:05:18.65,Default,,0,0,0,,WHY?
+Dialogue: 0,0:05:18.65,0:05:20.52,Default,,0,0,0,,THE EYES HAVE POWERS --
+Dialogue: 0,0:05:20.52,0:05:23.09,Default,,0,0,0,,POWERS THAT ARE DANGEROUS\N            IN THE WRONG HANDS.
+Dialogue: 0,0:05:23.09,0:05:24.29,Default,,0,0,0,,WHAT KIND OF POWERS?
+Dialogue: 0,0:05:24.29,0:05:26.82,Default,,0,0,0,,WELL, I-I CAN'T TELL YOU.
+Dialogue: 0,0:05:26.83,0:05:29.93,Default,,0,0,0,,OKAY, THEN,\N  WHO'S AFTER THEM?
+Dialogue: 0,0:05:29.93,0:05:32.50,Default,,0,0,0,,WELL, I CAN'T TELL YOU\N                THAT, EITHER.
+Dialogue: 0,0:05:32.50,0:05:35.03,Default,,0,0,0,,I'M ASKING YOU, PLEASE.
+Dialogue: 0,0:05:35.04,0:05:38.24,Default,,0,0,0,,GIVE ME THE CRYSTAL EYES,\N    JUST TILL THE DANGER PASSES.
+Dialogue: 0,0:05:38.24,0:05:39.47,Default,,0,0,0,,YOU MUST BE KIDDING.
+Dialogue: 0,0:05:39.47,0:05:42.00,Default,,0,0,0,,I'VE SPENT MY ENTIRE LIFE\N SEARCHING FOR THEM.
+Dialogue: 0,0:05:42.01,0:05:43.74,Default,,0,0,0,,SO DID MY FATHER.
+Dialogue: 0,0:05:43.74,0:05:46.48,Default,,0,0,0,,AND NOW YOU'RE ASKING ME\NTO HAND OVER MY LIFE'S WORK?
+Dialogue: 0,0:05:46.48,0:05:48.75,Default,,0,0,0,,NONE OF THAT WILL MATTER\N            IF THEY COME, OKAY?
+Dialogue: 0,0:05:48.75,0:05:50.48,Default,,0,0,0,,AND NOTHING YOU CAN DO\N               WILL STOP THEM.
+Dialogue: 0,0:05:50.48,0:05:51.98,Default,,0,0,0,,THE ANSWER IS NO!
+Dialogue: 0,0:05:51.99,0:05:55.39,Default,,0,0,0,,NOW, I HAVE\N OTHER APPOINTMENTS.
+Dialogue: 0,0:06:00.29,0:06:03.56,Default,,0,0,0,,NO WAY\NSHE'S GIVING THEM UP.
+Dialogue: 0,0:06:03.56,0:06:05.63,Default,,0,0,0,,IF DAI SHI COMES HERE,\N          SHE'S GONNA GET HURT.
+Dialogue: 0,0:06:05.63,0:06:06.80,Default,,0,0,0,,I'LL STAY AND KEEP WATCH.
+Dialogue: 0,0:06:06.80,0:06:09.00,Default,,0,0,0,,CASEY, IF DAI SHI\N   GETS THOSE EYES,
+Dialogue: 0,0:06:09.00,0:06:10.63,Default,,0,0,0,,{\i1} EVERYONE'S{\i0} GONNA GET HURT.
+Dialogue: 0,0:06:10.64,0:06:15.38,Default,,0,0,0,,LISTEN, THEO CALLED.\NRINSHI TROUBLE. I HAVE TO GO.
+Dialogue: 0,0:06:15.38,0:06:19.15,Default,,0,0,0,,WHATEVER HAPPENS, YOU PROTECT\N          THE EYES FIRST, RIGHT?
+Dialogue: 0,0:06:19.15,0:06:21.45,Default,,0,0,0,,YEAH. RIGHT.
+Dialogue: 0,0:06:21.45,0:06:22.88,Default,,0,0,0,,OKAY.
+Dialogue: 0,0:06:26.75,0:06:28.88,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:06:28.89,0:06:31.89,Default,,0,0,0,,GIVE ME YOUR FEAR, OCEAN BLUFF,
+Dialogue: 0,0:06:31.89,0:06:36.49,Default,,0,0,0,,SO THAT I MAY DESTROY MY ENEMIES\N        ONCE AND FOR ALL.
+Dialogue: 0,0:06:36.50,0:06:37.80,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:06:50.51,0:06:53.81,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:07:03.49,0:07:05.52,Default,,0,0,0,,I'M WITH YOU, THEO!
+Dialogue: 0,0:07:22.11,0:07:25.48,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:07:25.48,0:07:27.55,Default,,0,0,0,,GET OUT OF HERE! GO! GO!
+Dialogue: 0,0:07:27.55,0:07:29.05,Default,,0,0,0,,HYAH! HYAH! HYAH!
+Dialogue: 0,0:07:29.05,0:07:30.58,Default,,0,0,0,,HYAH! HYAH!
+Dialogue: 0,0:07:43.16,0:07:44.89,Default,,0,0,0,,FIRE!
+Dialogue: 0,0:07:48.67,0:07:51.44,Default,,0,0,0,,HYAH! HA! HYAH!
+Dialogue: 0,0:08:05.32,0:08:08.45,Default,,0,0,0,,RIGHT NOW, WE'RE DIGGING FOR\NA TYRANNOSAURUS REX IN AFRICA
+Dialogue: 0,0:08:08.45,0:08:10.62,Default,,0,0,0,,AND UNCOVERING A PTERODACTYL\N       IN PERU.
+Dialogue: 0,0:08:10.62,0:08:13.42,Default,,0,0,0,,WHICH PROJECT WERE YOU\NINTERESTED IN PHOTOGRAPHING?
+Dialogue: 0,0:08:13.43,0:08:16.16,Default,,0,0,0,,DINOSAURS ARE SO YESTERDAY.
+Dialogue: 0,0:08:16.16,0:08:19.30,Default,,0,0,0,,MY REAL PASSION LIES IN...
+Dialogue: 0,0:08:19.30,0:08:22.03,Default,,0,0,0,,THE CRYSTAL{\i1} EYES.{\i0}
+Dialogue: 0,0:08:22.04,0:08:23.21,Default,,0,0,0,,GIVE THEM TO ME!
+Dialogue: 0,0:08:23.20,0:08:24.50,Default,,0,0,0,,[ GASPS ]
+Dialogue: 0,0:08:24.50,0:08:25.73,Default,,0,0,0,,RUN!
+Dialogue: 0,0:08:25.74,0:08:27.24,Default,,0,0,0,,WHAT'S GOING ON?
+Dialogue: 0,0:08:27.24,0:08:28.87,Default,,0,0,0,,[ LAUGHS ]
+Dialogue: 0,0:08:28.88,0:08:31.21,Default,,0,0,0,,YES.\N     DAI SHI WILL BE PLEASED.
+Dialogue: 0,0:08:31.21,0:08:32.88,Default,,0,0,0,,Man: STOP RIGHT THERE!
+Dialogue: 0,0:08:34.41,0:08:36.28,Default,,0,0,0,,OR WHAT?
+Dialogue: 0,0:08:40.62,0:08:42.72,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:08:44.22,0:08:46.89,Default,,0,0,0,,NO!
+Dialogue: 0,0:08:49.00,0:08:50.93,Default,,0,0,0,,[ GROWLING ]
+Dialogue: 0,0:08:50.93,0:08:53.06,Default,,0,0,0,,Silvia: LET ME GO!\N                             AH.
+Dialogue: 0,0:09:01.17,0:09:03.47,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:09:06.45,0:09:07.75,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:09:07.75,0:09:09.48,Default,,0,0,0,,THE PERFECT DIVERSION.
+Dialogue: 0,0:09:09.48,0:09:10.85,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:09:22.03,0:09:23.13,Default,,0,0,0,,YOU OKAY?
+Dialogue: 0,0:09:23.13,0:09:25.20,Default,,0,0,0,,I'M FINE,\N               BUT THE EYES...
+Dialogue: 0,0:09:30.84,0:09:33.07,Default,,0,0,0,,I CAN SENSE\N             SOMETHING POWERFUL.
+Dialogue: 0,0:09:33.07,0:09:35.50,Default,,0,0,0,,ME TOO.\N          IT'S GETTING\N            STRONGER.
+Dialogue: 0,0:09:35.51,0:09:37.34,Default,,0,0,0,,AND CLOSER.
+Dialogue: 0,0:09:37.34,0:09:39.61,Default,,0,0,0,,THERE!
+Dialogue: 0,0:09:39.61,0:09:42.01,Default,,0,0,0,,GRIZZAKA!     GRIZZAKA!\NGRIZZAKA!              GRIZZAKA!
+Dialogue: 0,0:09:42.02,0:09:43.65,Default,,0,0,0,,SO, WE MEET AGAIN.
+Dialogue: 0,0:09:43.65,0:09:49.39,Default,,0,0,0,,THE FEAR OF THE CITY HAS MADE ME\NEVEN MORE POWERFUL THAN BEFORE!
+Dialogue: 0,0:09:53.23,0:09:55.70,Default,,0,0,0,,WHERE'D SHE GO?
+Dialogue: 0,0:09:55.70,0:09:57.17,Default,,0,0,0,,[ CHUCKLES ]
+Dialogue: 0,0:09:57.16,0:10:00.43,Default,,0,0,0,,SHOW ME.
+Dialogue: 0,0:10:00.43,0:10:02.20,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:10:02.20,0:10:03.40,Default,,0,0,0,,OH, NO.
+Dialogue: 0,0:10:03.40,0:10:06.20,Default,,0,0,0,,YES -- ALL EIGHT.
+Dialogue: 0,0:10:08.51,0:10:10.58,Default,,0,0,0,,HM.
+Dialogue: 0,0:10:15.05,0:10:16.35,Default,,0,0,0,,[ GRUNTS ]\N         [ TWIG SNAPS ]
+Dialogue: 0,0:10:16.35,0:10:17.92,Default,,0,0,0,,HUH?
+Dialogue: 0,0:10:25.43,0:10:28.00,Default,,0,0,0,,JUNGLE MASTER MODE!
+Dialogue: 0,0:10:30.83,0:10:32.83,Default,,0,0,0,,COME ON.
+Dialogue: 0,0:10:39.61,0:10:43.21,Default,,0,0,0,,WHAT ARE YOU DOING SO FAR\NOUT IN THE WOODS, RED RANGER?
+Dialogue: 0,0:10:43.21,0:10:44.78,Default,,0,0,0,,YOU MUST BE LOST.
+Dialogue: 0,0:10:44.78,0:10:46.01,Default,,0,0,0,,FAR FROM IT.
+Dialogue: 0,0:10:46.01,0:10:47.58,Default,,0,0,0,,I KNOW YOU HAVE\N              THE CRYSTAL EYES,
+Dialogue: 0,0:10:47.58,0:10:49.35,Default,,0,0,0,,AND YOU'RE NOT LEAVING HERE\N                  WITH THEM.
+Dialogue: 0,0:10:49.35,0:10:51.08,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:10:51.08,0:10:53.65,Default,,0,0,0,,PHANTOM BEASTS\N            ARE NOT COMING BACK.
+Dialogue: 0,0:10:53.65,0:10:56.18,Default,,0,0,0,,NEVER SAY NEVER.
+Dialogue: 0,0:11:08.20,0:11:10.27,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:11:26.49,0:11:27.92,Default,,0,0,0,,TAKE THIS.
+Dialogue: 0,0:11:27.92,0:11:30.52,Default,,0,0,0,,AAH!
+Dialogue: 0,0:11:48.74,0:11:50.24,Default,,0,0,0,,CHARGE!
+Dialogue: 0,0:11:54.91,0:11:56.51,Default,,0,0,0,,TOGETHER!
+Dialogue: 0,0:12:08.73,0:12:10.90,Default,,0,0,0,,THE PHANTOM BEASTS\N     WILL RETURN.
+Dialogue: 0,0:12:10.90,0:12:12.90,Default,,0,0,0,,NOT WITHOUT A FIGHT,\N                   JARROD.
+Dialogue: 0,0:12:12.90,0:12:15.74,Default,,0,0,0,,AND A FIGHT IS EXACTLY\NWHAT YOU'RE GONNA GET.
+Dialogue: 0,0:12:18.87,0:12:20.27,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:12:23.28,0:12:26.25,Default,,0,0,0,,AAH!
+Dialogue: 0,0:12:29.48,0:12:30.58,Default,,0,0,0,,JELLICA!
+Dialogue: 0,0:12:32.55,0:12:34.32,Default,,0,0,0,,NO!
+Dialogue: 0,0:12:34.32,0:12:36.19,Default,,0,0,0,,YOUR FRIENDS\N HAVE BEEN DESTROYED.
+Dialogue: 0,0:12:36.19,0:12:39.66,Default,,0,0,0,,MY FRIENDS CAN DEFEAT\N                 YOUR RINSHI.
+Dialogue: 0,0:12:39.66,0:12:42.49,Default,,0,0,0,,RINSHI, YES, BUT THEY ARE\N  BATTLING GRIZZAKA.
+Dialogue: 0,0:12:42.50,0:12:44.87,Default,,0,0,0,,THEY HAVEN'T A CHANCE\N     AGAINST HIM.
+Dialogue: 0,0:12:44.86,0:12:46.19,Default,,0,0,0,,GRIZZAKA?
+Dialogue: 0,0:12:46.20,0:12:49.00,Default,,0,0,0,,ZOCATO!
+Dialogue: 0,0:12:49.00,0:12:50.77,Default,,0,0,0,,AAH!
+Dialogue: 0,0:12:53.17,0:12:54.81,Default,,0,0,0,,THEY'RE MINE.
+Dialogue: 0,0:12:54.81,0:12:56.41,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:13:00.11,0:13:02.71,Default,,0,0,0,,FIRING JETS!
+Dialogue: 0,0:13:09.72,0:13:12.35,Default,,0,0,0,,THIS ISN'T OVER YET.
+Dialogue: 0,0:13:12.36,0:13:13.86,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:13:13.86,0:13:17.33,Default,,0,0,0,,ZOCATO!
+Dialogue: 0,0:13:23.30,0:13:26.44,Default,,0,0,0,,WE'VE GOT TO THINK\N        OF A DIFFERENT STRATEGY.
+Dialogue: 0,0:13:29.54,0:13:31.74,Default,,0,0,0,,POOR, LITTLE RANGERS.
+Dialogue: 0,0:13:31.75,0:13:35.62,Default,,0,0,0,,WHILE DAI SHI DESTROYS ONE,\N  GRIZZAKA DESTROYS THE OTHERS.
+Dialogue: 0,0:13:35.62,0:13:36.55,Default,,0,0,0,,CHARMING.
+Dialogue: 0,0:13:45.19,0:13:47.32,Default,,0,0,0,,[ GROANING ]
+Dialogue: 0,0:13:47.33,0:13:49.03,Default,,0,0,0,,WE NEED CASEY!
+Dialogue: 0,0:13:49.03,0:13:50.70,Default,,0,0,0,,EVEN IF HE{\i1} WAS{\i0} HERE...
+Dialogue: 0,0:13:50.70,0:13:52.47,Default,,0,0,0,,THIS GUY'S TOO MUCH.
+Dialogue: 0,0:13:52.47,0:13:53.50,Default,,0,0,0,,AND HE'S NOT DONE YET.
+Dialogue: 0,0:13:53.50,0:13:57.07,Default,,0,0,0,,[ GROWLING ]
+Dialogue: 0,0:14:04.21,0:14:07.04,Default,,0,0,0,,YOU'VE DESTROYED\N       ALL OF MY WARRIORS,
+Dialogue: 0,0:14:07.05,0:14:09.75,Default,,0,0,0,,MY ROYAL GUARDS,
+Dialogue: 0,0:14:09.75,0:14:13.99,Default,,0,0,0,,AND THE GREAT OVERLORD\N            CARNISOAR.
+Dialogue: 0,0:14:13.99,0:14:17.76,Default,,0,0,0,,FINALLY, I SHALL DESTROY YOU!
+Dialogue: 0,0:14:24.43,0:14:25.86,Default,,0,0,0,,CASEY!
+Dialogue: 0,0:14:25.87,0:14:28.24,Default,,0,0,0,,YOU'RE ABOUT TO GET A DOSE\N      OF YOUR OWN MEDICINE.
+Dialogue: 0,0:14:28.23,0:14:30.86,Default,,0,0,0,,CLAW BOOSTER! HYAH!
+Dialogue: 0,0:14:33.21,0:14:35.04,Default,,0,0,0,,WHAT?!\NOH!                        WHOA!
+Dialogue: 0,0:14:35.04,0:14:37.14,Default,,0,0,0,,DOM, LET ME HAVE YOUR MORPHER.
+Dialogue: 0,0:14:37.14,0:14:40.07,Default,,0,0,0,,REALLY? OKAY.\N                  [ GRUNTS ]
+Dialogue: 0,0:14:45.65,0:14:49.42,Default,,0,0,0,,TIGER AND RHINO COMBINE.\N            [ GRUNTS ]
+Dialogue: 0,0:14:49.42,0:14:51.95,Default,,0,0,0,,HEY! HOW DID YOU KNOW\N               THAT WOULD WORK?
+Dialogue: 0,0:14:51.96,0:14:54.43,Default,,0,0,0,,I DIDN'T KNOW UNTIL NOW.
+Dialogue: 0,0:14:54.43,0:14:56.90,Default,,0,0,0,,HA! IT WON'T WORK.
+Dialogue: 0,0:14:56.90,0:14:58.83,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:15:45.65,0:15:49.42,Default,,0,0,0,,OH! FINISH THIS,\N            GRIZZAKA!
+Dialogue: 0,0:15:49.42,0:15:51.79,Default,,0,0,0,,FIRING JETS!
+Dialogue: 0,0:16:04.23,0:16:06.93,Default,,0,0,0,,ALL RIGHT!\N             CASEY,\N      HOW DID YOU DO THAT?
+Dialogue: 0,0:16:06.93,0:16:09.90,Default,,0,0,0,,WELL, I FIGURED\NGRIZZAKA'S TOO POWERFUL
+Dialogue: 0,0:16:09.90,0:16:11.47,Default,,0,0,0,,FOR ANY OF US ALONE,
+Dialogue: 0,0:16:11.47,0:16:14.24,Default,,0,0,0,,BUT NOW WE HAVE\NDOMINIC'S RHINO POWER.
+Dialogue: 0,0:16:14.24,0:16:15.24,Default,,0,0,0,,YEAH.
+Dialogue: 0,0:16:15.24,0:16:17.11,Default,,0,0,0,,CASEY'S RIGHT.
+Dialogue: 0,0:16:17.11,0:16:18.41,Default,,0,0,0,,THAT'S WHAT MADE\N  THE DIFFERENCE.
+Dialogue: 0,0:16:18.41,0:16:19.98,Default,,0,0,0,,IT'S ALL ABOUT THE RHINO,
+Dialogue: 0,0:16:19.98,0:16:21.51,Default,,0,0,0,,BUT I'LL NEED\N               MY MORPHER BACK.
+Dialogue: 0,0:16:21.51,0:16:22.74,Default,,0,0,0,,YOU GOT IT.
+Dialogue: 0,0:16:22.75,0:16:24.72,Default,,0,0,0,,HEY, CASE, I'M GLAD\N        YOU DIDN'T HURT YOURSELF
+Dialogue: 0,0:16:24.72,0:16:25.72,Default,,0,0,0,,WITH THIS THING.
+Dialogue: 0,0:16:25.72,0:16:26.75,Default,,0,0,0,,YEAH, RIGHT.
+Dialogue: 0,0:16:26.75,0:16:29.32,Default,,0,0,0,,YOU READY TO DO THIS?
+Dialogue: 0,0:16:29.32,0:16:31.62,Default,,0,0,0,,YEAH.     YEAH.\NYEAH.                      YEAH.
+Dialogue: 0,0:16:31.62,0:16:33.45,Default,,0,0,0,,YOU'D{\i1} BETTER{\i0} BE READY.
+Dialogue: 0,0:16:33.46,0:16:35.33,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:16:35.33,0:16:37.46,Default,,0,0,0,,All: FIRING JETS!
+Dialogue: 0,0:16:39.33,0:16:41.33,Default,,0,0,0,,CLAW CANNON!
+Dialogue: 0,0:16:41.33,0:16:43.20,Default,,0,0,0,,WOLF BLADE!
+Dialogue: 0,0:16:43.20,0:16:44.63,Default,,0,0,0,,RHINO BLADE!
+Dialogue: 0,0:16:46.21,0:16:49.01,Default,,0,0,0,,RAH!
+Dialogue: 0,0:16:49.01,0:16:51.84,Default,,0,0,0,,FIRE!     FIRE!\NFIRE!                      FIRE!
+Dialogue: 0,0:16:51.84,0:16:54.24,Default,,0,0,0,,[ GRUNTS ]
+Dialogue: 0,0:16:54.25,0:16:55.78,Default,,0,0,0,,[ GROANING ]
+Dialogue: 0,0:17:01.62,0:17:02.62,Default,,0,0,0,,YEAH.     YEAH.\NYEAH.                      YEAH.
+Dialogue: 0,0:17:02.62,0:17:03.72,Default,,0,0,0,,WE DID IT.
+Dialogue: 0,0:17:03.72,0:17:06.19,Default,,0,0,0,,HOLD ON.\NWE HAVE SEEN THIS BEFORE.
+Dialogue: 0,0:17:06.19,0:17:09.02,Default,,0,0,0,,THAT WAS NOTHING.
+Dialogue: 0,0:17:09.03,0:17:12.20,Default,,0,0,0,,I WON'T LET IT HAPPEN AGAIN.
+Dialogue: 0,0:17:12.20,0:17:16.74,Default,,0,0,0,,I'M THE STRONGEST FIGHTER\N       THERE WILL EVER BE!
+Dialogue: 0,0:17:16.74,0:17:18.64,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:17:21.34,0:17:22.97,Default,,0,0,0,,WHOA.
+Dialogue: 0,0:17:22.98,0:17:27.18,Default,,0,0,0,,All: JUNGLE SPIRITS, GO!
+Dialogue: 0,0:17:27.18,0:17:29.68,Default,,0,0,0,,GORILLA SPIRIT!
+Dialogue: 0,0:17:29.68,0:17:31.18,Default,,0,0,0,,PENGUIN SPIRIT!
+Dialogue: 0,0:17:31.18,0:17:33.45,Default,,0,0,0,,ANTELOPE SPIRIT!
+Dialogue: 0,0:17:34.95,0:17:38.99,Default,,0,0,0,,All:\N     JUNGLE MASTER MEGAZORD!
+Dialogue: 0,0:17:41.56,0:17:45.90,Default,,0,0,0,,SPIRIT OF THE WOLF...COMBINE!
+Dialogue: 0,0:17:45.90,0:17:49.17,Default,,0,0,0,,WOLF PRIDE MEGAZORD!
+Dialogue: 0,0:17:52.54,0:17:54.11,Default,,0,0,0,,DEFEAT THEM, GRIZZAKA.
+Dialogue: 0,0:17:54.11,0:17:56.74,Default,,0,0,0,,IF YOU LOSE,\N        DAI SHI WILL DESTROY ME!
+Dialogue: 0,0:18:15.16,0:18:19.23,Default,,0,0,0,,COULD THIS BE THE GREATEST\N MATCHUP OF ALL TIME?
+Dialogue: 0,0:18:19.23,0:18:23.50,Default,,0,0,0,,YIKES! THREE'S A CROWD.\N         I'M OUT OF HERE.
+Dialogue: 0,0:18:23.50,0:18:26.17,Default,,0,0,0,,I LOST THE CRYSTAL EYES.
+Dialogue: 0,0:18:28.91,0:18:32.15,Default,,0,0,0,,ZOCATO!
+Dialogue: 0,0:18:32.15,0:18:33.28,Default,,0,0,0,,AAH!
+Dialogue: 0,0:18:36.38,0:18:38.58,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:18:38.58,0:18:40.55,Default,,0,0,0,,RHINO POWER!
+Dialogue: 0,0:18:43.06,0:18:45.46,Default,,0,0,0,,RHINO ZORD WARRIOR MODE!
+Dialogue: 0,0:18:50.73,0:18:52.00,Default,,0,0,0,,HA!
+Dialogue: 0,0:18:56.60,0:18:58.57,Default,,0,0,0,,WEAK!
+Dialogue: 0,0:18:58.57,0:19:01.14,Default,,0,0,0,,[ GROWLING ]
+Dialogue: 0,0:19:08.88,0:19:11.48,Default,,0,0,0,,IT IS YOUR TURN TO LEARN\N   THE SAME LESSON
+Dialogue: 0,0:19:11.48,0:19:14.28,Default,,0,0,0,,ALL OF MY ENEMIES HAVE.
+Dialogue: 0,0:19:14.29,0:19:19.19,Default,,0,0,0,,THERE IS NO ONE AS POWERFUL\NAS GRIZZAKA AND NEVER WILL BE!
+Dialogue: 0,0:19:19.19,0:19:21.12,Default,,0,0,0,,GUYS, YOU READY TO END THIS?
+Dialogue: 0,0:19:24.26,0:19:25.73,Default,,0,0,0,,LET'S DO IT.
+Dialogue: 0,0:19:25.73,0:19:28.43,Default,,0,0,0,,RIGHT WITH YOU, DOM.
+Dialogue: 0,0:19:28.43,0:19:30.63,Default,,0,0,0,,ALL AT ONCE!\N             COME ON!
+Dialogue: 0,0:19:38.95,0:19:41.25,Default,,0,0,0,,ANIMAL SPIRITS!
+Dialogue: 0,0:19:47.99,0:19:50.42,Default,,0,0,0,,All: STAMPEDE!
+Dialogue: 0,0:19:57.86,0:19:59.99,Default,,0,0,0,,JUNGLE MASTER SPIN ATTACK!
+Dialogue: 0,0:20:19.79,0:20:21.42,Default,,0,0,0,,[ GROANING ]
+Dialogue: 0,0:20:24.19,0:20:26.92,Default,,0,0,0,,IMPOSSIBLE.
+Dialogue: 0,0:20:26.93,0:20:29.26,Default,,0,0,0,,I AM INVINCIBLE.
+Dialogue: 0,0:20:29.26,0:20:34.33,Default,,0,0,0,,NO ONE IS STRONGER\N          THAN GRIZZAKA.
+Dialogue: 0,0:20:34.33,0:20:38.40,Default,,0,0,0,,All:\N    POWER RANGERS JUNGLE FURY!
+Dialogue: 0,0:20:38.40,0:20:40.63,Default,,0,0,0,,A NEW ERA HAS BEGUN.
+Dialogue: 0,0:20:47.25,0:20:50.42,Default,,0,0,0,,NOT ALL IS LOST.
+Dialogue: 0,0:20:50.42,0:20:51.72,Default,,0,0,0,,[ LAUGHS EVILLY ]
+Dialogue: 0,0:20:55.49,0:20:57.16,Default,,0,0,0,,I DON'T KNOW HOW\N    TO THANK YOU.
+Dialogue: 0,0:20:57.16,0:20:59.03,Default,,0,0,0,,I NEVER THOUGHT\N I'D SEE THEM AGAIN.
+Dialogue: 0,0:20:59.03,0:21:01.30,Default,,0,0,0,,I'M SORRY I DIDN'T LISTEN\N    TO YOU BEFORE.
+Dialogue: 0,0:21:01.29,0:21:02.79,Default,,0,0,0,,NO PROBLEM.
+Dialogue: 0,0:21:02.80,0:21:05.60,Default,,0,0,0,,PERFECT STRANGER WALKS IN\N     AND WANTS YOUR LIFE'S WORK?
+Dialogue: 0,0:21:05.60,0:21:07.43,Default,,0,0,0,,I'D PROBABLY DO\N               THE SAME THING.
+Dialogue: 0,0:21:07.43,0:21:10.33,Default,,0,0,0,,WELL, YOU'RE NOT\NA PERFECT STRANGER ANYMORE.
+Dialogue: 0,0:21:10.34,0:21:12.44,Default,,0,0,0,,KEEP THEM SAFE FOR ME,\N       PLEASE,
+Dialogue: 0,0:21:12.44,0:21:14.74,Default,,0,0,0,,JUST UNTIL THE DANGER\N     HAS PASSED.
+Dialogue: 0,0:21:14.74,0:21:17.07,Default,,0,0,0,,THANKS.\N         I WAS HOPING YOU'D ASK.
+Dialogue: 0,0:21:17.08,0:21:18.25,Default,,0,0,0,,NO. THANK YOU.
+Dialogue: 0,0:21:18.24,0:21:21.94,Default,,0,0,0,,OH, AND BY THE WAY,\NI'VE FIGURED IT OUT.
+Dialogue: 0,0:21:21.95,0:21:24.58,Default,,0,0,0,,YOUR SPIRIT IS THE TIGER.
+Dialogue: 0,0:21:24.58,0:21:27.35,Default,,0,0,0,,[ CHUCKLES ]
+Dialogue: 0,0:21:29.72,0:21:32.69,Default,,0,0,0,,SHE WANTS US\N      TO TAKE CARE OF THEM.
+Dialogue: 0,0:21:32.69,0:21:34.49,Default,,0,0,0,,OH, SMART LADY.
+Dialogue: 0,0:21:34.49,0:21:37.52,Default,,0,0,0,,YOU KNOW, WHEN YOU WERE\N               FIGHTING CAMILLE
+Dialogue: 0,0:21:37.53,0:21:39.90,Default,,0,0,0,,AND YOU DECIDED\N           TO SAVE DR. JENNINGS,
+Dialogue: 0,0:21:39.90,0:21:41.67,Default,,0,0,0,,YOU COULD'VE LOST\N                  THE EYES.
+Dialogue: 0,0:21:41.67,0:21:43.47,Default,,0,0,0,,MAYBE.
+Dialogue: 0,0:21:43.47,0:21:45.97,Default,,0,0,0,,BUT MY INSTINCTS TOLD ME\NIT WAS A GAMBLE I COULD WIN.
+Dialogue: 0,0:21:45.97,0:21:48.97,Default,,0,0,0,,OH, WELL, THEN, YOU GOT\N          SOME SHARP INSTINCTS,
+Dialogue: 0,0:21:48.97,0:21:51.50,Default,,0,0,0,,AND YOU MIGHT'VE BEEN\N           A LITTLE LUCKY, TOO.
+Dialogue: 0,0:21:51.51,0:21:52.78,Default,,0,0,0,,I JUST WISH I KNEW
+Dialogue: 0,0:21:52.78,0:21:55.18,Default,,0,0,0,,WHERE THOSE OTHER THREE\N              CRYSTAL EYES WERE.
+Dialogue: 0,0:21:55.18,0:21:58.68,Default,,0,0,0,,THE TIME IS ALMOST HERE.
+Dialogue: 0,0:21:58.68,0:22:00.58,Default,,0,0,0,,[ LAUGHS EVILLY ]
